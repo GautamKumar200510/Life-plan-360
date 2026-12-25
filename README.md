@@ -10,7 +10,7 @@ Life Plan 360° is an enterprise-grade wealth management and financial planning 
 
 ---
 
-## 🌟 Key Architecture & Features
+##  Key Architecture & Features
 
 ### 1. Executive Wealth Dashboard
 - **Real-Time Financial Cards**: Total Income, Total Expenses, Total Savings, Total Investments, Net Worth ($Net Worth = Assets - Liabilities$), and Monthly Budget Utilization.
