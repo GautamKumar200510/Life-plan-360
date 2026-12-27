@@ -77,7 +77,7 @@ Life Plan 360° is an enterprise-grade wealth management and financial planning 
 
 ---
 
-## 📁 Project Folder Structure
+##  Project Folder Structure
 
 ```
 life-plan-360/
