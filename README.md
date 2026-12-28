@@ -168,7 +168,7 @@ life-plan-360/
 
 ---
 
-## 🔑 Environment Variables Configuration
+##  Environment Variables Configuration
 
 Create a `.env.local` file in the root directory:
 
