@@ -189,7 +189,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 ---
 
-## 🗄️ Supabase PostgreSQL Setup Instructions
+##  Supabase PostgreSQL Setup Instructions
 
 1. Log into your [Supabase Dashboard](https://app.supabase.com) and create a new project.
 2. Navigate to **SQL Editor** in the left sidebar.
