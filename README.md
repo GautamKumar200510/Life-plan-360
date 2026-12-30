@@ -205,7 +205,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 
 ---
 
-## 💻 Local Development Commands
+##  Local Development Commands
 
 ### Prerequisites
 - Node.js `v18.x` or `v20.x` or `v24.x`
