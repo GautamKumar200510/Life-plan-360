@@ -280,7 +280,7 @@ npm run start
 
 ---
 
-## 🚀 Deployment Instructions for Vercel
+##  Deployment Instructions for Vercel
 
 1. Push the code repository to GitHub, GitLab, or Bitbucket.
 2. Sign in to [Vercel](https://vercel.com) and click **"Add New Project"**.
